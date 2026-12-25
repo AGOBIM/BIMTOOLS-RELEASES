@@ -13,11 +13,19 @@ BIMTOOLS Third-Party Notices
 3. shairport-sync (MIT License)
    Copyright (c) Mike Brady
    https://github.com/mikebrady/shairport-sync
-   Companion AirPlay receiver daemon configured via config/shairport-sync.conf.
+   Companion AirPlay receiver used by BIMTOOLS Airplay (configured via config/shairport-sync.conf).
    Based on the original Shairport by James Laird.
-
-4. Bundled components used by shairport-sync builds:
+   Bundled components:
    - ALAC decoder by David Hammerton
    - tinysvcmdns by Darell Tan
    - popt & libconfig (statically linked when cross-compiled)
    - OpenSSL (dynamically linked from Maschine+ NativeOS)
+
+4. bluez-alsa / BlueALSA (MIT License)
+   Copyright (c) Arkadiusz Bokowy
+   https://github.com/arkq/bluez-alsa
+   Companion Bluetooth A2DP sink used by BIMTOOLS Bluetooth (bluealsad + bluealsa-aplay).
+   Bundled / linked components:
+   - libsbc (LGPL-2.1, statically linked) — Bluetooth SBC audio codec
+   - BlueZ / libbluetooth (GPL-2.0 / LGPL-2.1, dynamically linked from Maschine+ NativeOS)
+   - D-Bus & GLib/GIO (dynamically linked from Maschine+ NativeOS)
