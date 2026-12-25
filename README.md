@@ -31,5 +31,11 @@ Because NativeOS mounts `/` read-only, if you have **Custom Resources** enabled 
 os.execute('"/run/media/mmcblk0p1/Native Instruments/start_bimtools.sh" >/tmp/bimtools-boot.log 2>&1 &')
 ```
 
+## Disclaimer
+
+These tools are shared in the spirit of open-source software, provided **"as is"** without warranty of any kind. While everything here has been tested on a real Maschine+ standalone unit, every setup is different—please back up your SD card and projects before installing.
+
+By downloading, installing, or using **BIMTOOLS**, you agree that the author is not responsible for any damage, data loss, crashes, audio issues, or hardware/software problems resulting from installation, modification, or misuse. Have fun, experiment safely, and enjoy!
+
 ## Licensing & Credits
 See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
