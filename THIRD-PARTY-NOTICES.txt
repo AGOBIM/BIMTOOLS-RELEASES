@@ -1,0 +1,23 @@
+BIMTOOLS Third-Party Notices
+============================
+
+1. Native Instruments maschine-plus-sdk-examples (MIT License)
+   Copyright (c) 2026 inMusic NI GmbH
+   https://github.com/nativeinstruments/maschine-plus-sdk-examples
+   Shared VST3 helper templates and CMake preset structure.
+
+2. Steinberg VST3 SDK (MIT License)
+   https://github.com/steinbergmedia/vst3sdk
+   Fetched at build time via CMake.
+
+3. shairport-sync (MIT License)
+   Copyright (c) Mike Brady
+   https://github.com/mikebrady/shairport-sync
+   Companion AirPlay receiver daemon configured via config/shairport-sync.conf.
+   Based on the original Shairport by James Laird.
+
+4. Bundled components used by shairport-sync builds:
+   - ALAC decoder by David Hammerton
+   - tinysvcmdns by Darell Tan
+   - popt & libconfig (statically linked when cross-compiled)
+   - OpenSSL (dynamically linked from Maschine+ NativeOS)
