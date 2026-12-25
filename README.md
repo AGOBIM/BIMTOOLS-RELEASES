@@ -7,15 +7,14 @@ Public binary releases for **BIMTOOLS** on **Native Instruments Maschine+** stan
 Download **`BIMTOOLS-Airplay-v1.0.0-maschine-plus.tar.gz`** from the [Releases](../../releases) tab.
 
 ### Included
-- **`BIMTOOLS AirplayIN.vst3`** (`BIMTOOLS AirplayIN`, vendor `BIMTOOLS`) — Headless VST3 instrument that reads live stereo PCM from `/tmp/airplay.pcm` with `Gain` (`0–200%`) and `Mute` controls, making AirPlay selectable as an **Internal** input source on the Maschine+ Sampling page.
-- **`shairport-sync`** — Cross-compiled AirPlay receiver binary for Maschine+ NativeOS (Goldmont/x86_64, `glibc 2.35`).
-- **`shairport-sync.conf`** — Configured as **`BIMTOOLS Airplay`** outputting to `/tmp/airplay.pcm`.
-- **`LICENSE`** & **`THIRD-PARTY-NOTICES.txt`**
+- **`BIMTOOLS AirplayIN.vst3`** (vendor `BIMTOOLS`) — Headless VST3 instrument that reads live stereo PCM from `/tmp/airplay.pcm` with `Gain` (`0–200%`) and `Mute` controls, making AirPlay selectable as an **Internal** input source on the Maschine+ Sampling page.
+- **`BIMTOOLS Airplay`** (`shairport-sync` binary + `shairport-sync.conf`) — Cross-compiled AirPlay receiver for Maschine+ NativeOS (Goldmont/x86_64, `glibc 2.35`), outputting live PCM to `/tmp/airplay.pcm`.
+- **`LICENSE`** & **`THIRD-PARTY-NOTICES.txt`** (full open-source credits)
 
 ### Quick Install on Maschine+
 1. Copy `BIMTOOLS AirplayIN.vst3` to `/run/media/mmcblk0p1/Native Instruments/VST/` and rescan **Custom VSTs**.
-2. Copy `shairport-sync` and `shairport-sync.conf` to `/run/media/mmcblk0p1/Native Instruments/shairport-sync/`.
-3. Start the receiver:
+2. Copy the `BIMTOOLS Airplay` files (`shairport-sync` and `shairport-sync.conf`) to `/run/media/mmcblk0p1/Native Instruments/shairport-sync/`.
+3. Start **`BIMTOOLS Airplay`**:
    ```bash
    chmod +x "/run/media/mmcblk0p1/Native Instruments/shairport-sync/shairport-sync"
    nohup "/run/media/mmcblk0p1/Native Instruments/shairport-sync/shairport-sync" \
